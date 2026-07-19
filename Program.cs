@@ -47,8 +47,7 @@ namespace BancoTechCajero
             MostrarMenu();
         }
 
-        // Este método solo despliega el menú y vuelve a llamarse a sí mismo
-        // (se usa en vez de un ciclo, ya que el reto no permite while/for)
+        
         static void MostrarMenu()
         {
             Console.WriteLine("Seleccione una opción");
@@ -314,7 +313,6 @@ namespace BancoTechCajero
             Console.ReadKey();
             Console.Clear();
 
-            // Se llama otra vez a MostrarMenu en lugar de usar un ciclo
             MostrarMenu();
         }
     }
